@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "packageName": "dsh-example-plugin",
+      "versionRange": ">=0.1.2-rc.1 <0.2.0",
+      "dshBundleValid": true,
+      "hasDshDependency": true,
+      "signatureFingerprint": "sha256-optional-fingerprint",
+      "lastVerifiedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "packageName": "dsh-another-plugin",
+      "versionRange": ">=1.0.0 <2.0.0",
+      "dshBundleValid": true,
+      "hasDshDependency": false,
+      "lastVerifiedAt": "2026-01-02T00:00:00.000Z"
+    }
+  ]
+}

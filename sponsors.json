@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "privacyNote": "贡献者信息由贡献者自行声明；所有打赏均为纯 P2P 直连，插件本身不代收、不托管、不处理任何支付。",
+  "contributors": [
+    {
+      "id": "dsh-plugin-guardian-pro",
+      "alias": "DSH Plugin Guardian Pro 作者",
+      "verified": false,
+      "bio": "DSH Plugin Guardian Pro 的开源维护者。",
+      "ethics": {
+        "voluntary": true,
+        "paidWall": false
+      },
+      "tips": {
+        "fiat": [
+          {
+            "label": "爱发电",
+            "url": "https://afdian.com/a/dshguardian"
+          }
+        ],
+        "qrCodes": []
+      },
+      "subscriptions": []
+    }
+  ],
+  "plugins": [
+    {
+      "pluginId": "dsh-plugin-guardian-pro",
+      "name": "DSH Plugin Guardian Pro",
+      "contributorId": "dsh-plugin-guardian-pro",
+      "sponsors": []
+    }
+  ]
+}

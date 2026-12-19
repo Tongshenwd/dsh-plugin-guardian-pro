@@ -1,0 +1,15 @@
+# dsh-plugin-guardian-pro bundle patch.
+# `registryUrls` is empty by default: with no configured source the plugin stays
+# in a clean "registry not configured" state instead of blocking startup.
+# To use a trusted index, override this config in your profile's cordis.patch.yml:
+#   - id: dsh-plugin-guardian-pro
+#     config:
+#       registryUrls:
+#         - https://example.com/registry.json
+- insert:
+    - id: dsh-plugin-guardian-pro
+      name: 'dsh-plugin-guardian-pro'
+      config:
+        registryUrls: []
+        fetchTimeoutMs: 8000
+        refreshIntervalMs: 900000
